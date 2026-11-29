@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A neutral illustrated chest-up portrait placeholder.</desc>
+  <circle cx="250" cy="190" r="100" fill="#686e70"/>
+  <path fill="#5a6062" d="M205 250h90v120h-90z"/>
+  <path fill="#303537" d="M50 700V500l120-90 80 62 80-62 120 90v200z"/>
+  <path fill="#404648" d="M170 410l80 62 80-62 38 28-81 120h-74l-81-120z"/>
+  <text x="250" y="590" text-anchor="middle" fill="#cdd1d2" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">YOUR</text>
+  <text x="250" y="613" text-anchor="middle" fill="#cdd1d2" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4">PORTRAIT</text>
+</svg>
